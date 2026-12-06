@@ -94,22 +94,12 @@ Almost all content lives in **[`src/data/portfolio.ts`](src/data/portfolio.ts)**
 
 SEO metadata (title, description, Open Graph, structured data) is in [`index.html`](index.html). If you change your name or title, update it there too. The social preview image is `public/og-image.png` (1200×630).
 
-## 8. Add your resume PDF
-
-Put your resume at:
-
-```
-public/resume.pdf
-```
-
-The filename must be exactly `resume.pdf`. The navbar, hero and contact buttons all link to `/resume.pdf`. Commit and push, and Cloudflare redeploys automatically.
-
 ---
 
 ## Project structure
 
 ```
-public/            favicon.svg, og-image.png, robots.txt, sitemap.xml, _headers, resume.pdf (add yours)
+public/            favicon.svg, og-image.png, robots.txt, sitemap.xml, _headers
 src/
   components/
     layout/        Navbar, Footer

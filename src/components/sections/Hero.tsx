@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react'
-import { ArrowRight, Download, MapPin } from 'lucide-react'
+import { ArrowRight, MapPin } from 'lucide-react'
 import { profile } from '../../data/portfolio'
 import { CodeCard } from '../ui/CodeCard'
 import { SocialLinks } from '../ui/SocialLinks'
@@ -68,10 +68,6 @@ export function Hero() {
               <a href="#projects" className="btn-primary group">
                 Explore My Work
                 <ArrowRight aria-hidden="true" className="size-4 transition-transform duration-200 group-hover:translate-x-0.5" />
-              </a>
-              <a href={profile.resumeUrl} download={profile.resumeFileName} className="btn-secondary">
-                <Download aria-hidden="true" className="size-4" />
-                Download Resume
               </a>
             </div>
           </div>

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { FileText, Menu, X } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import { navItems, profile } from '../../data/portfolio'
 
 export function Navbar() {
@@ -95,15 +95,6 @@ export function Navbar() {
               </li>
             ))}
           </ul>
-          <a
-            href={profile.resumeUrl}
-            target="_blank"
-            rel="noopener"
-            className="btn-secondary ml-3 min-h-9 px-3.5"
-          >
-            <FileText aria-hidden="true" className="size-4" />
-            Resume
-          </a>
         </div>
 
         {/* Mobile toggle */}
@@ -133,18 +124,6 @@ export function Navbar() {
               </a>
             </li>
           ))}
-          <li className="mt-2 pb-2">
-            <a
-              href={profile.resumeUrl}
-              target="_blank"
-              rel="noopener"
-              onClick={() => setOpen(false)}
-              className="btn-primary w-full"
-            >
-              <FileText aria-hidden="true" className="size-4" />
-              View Resume
-            </a>
-          </li>
         </ul>
       </div>
     </header>

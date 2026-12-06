@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ArrowUpRight, Download, Mail } from 'lucide-react'
+import { ArrowUpRight, Mail } from 'lucide-react'
 import { profile } from '../../data/portfolio'
 import { GithubIcon, LinkedinIcon } from '../ui/BrandIcons'
 import { Reveal } from '../ui/Reveal'
@@ -40,10 +40,6 @@ export function Contact() {
                     Email Me
                   </a>
                 )}
-                <a href={profile.resumeUrl} download={profile.resumeFileName} className="btn-secondary">
-                  <Download aria-hidden="true" className="size-4" />
-                  Download Resume
-                </a>
               </div>
             </div>
 
