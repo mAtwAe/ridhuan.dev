@@ -147,7 +147,7 @@ export const skillCategories: SkillCategory[] = [
     title: 'DevOps & Cloud',
     description: 'Build, ship and run',
     level: 'active',
-    skills: ['Docker', 'Kubernetes', 'OpenShift', 'Jenkins', 'Git', 'CI/CD'],
+    skills: ['Docker', 'Kubernetes', 'OpenShift', 'Jenkins', 'GitHub Actions', 'Git', 'CI/CD'],
   },
   {
     id: 'tools',
@@ -161,7 +161,7 @@ export const skillCategories: SkillCategory[] = [
     title: 'Currently Exploring',
     description: 'What I am learning next',
     level: 'exploring',
-    skills: ['Golang', 'Distributed Systems', 'Cloud Architecture', 'Kafka'],
+    skills: ['Golang', 'AWS Serverless', 'Python / FastAPI', 'Distributed Systems', 'Kafka'],
   },
 ]
 
@@ -179,22 +179,22 @@ export const projects: Project[] = [
     flow: ['Retrieve from SFTP', 'Validate input', 'Persist to database', 'Retry & log failures'],
   },
   {
-    title: 'Personal Finance & Expense Tracker',
+    title: 'TaskForge — Job Processing API',
     description:
-      'A personal finance application concept for recording expenses, categorizing transactions, and analyzing spending patterns.',
-    tech: ['Golang', 'PostgreSQL', 'REST API', 'React'],
-    status: 'in-development',
+      'A PostgreSQL-backed background job system. Independent workers claim jobs with row locking (FOR UPDATE SKIP LOCKED), retry failures with exponential backoff, and scale horizontally under Docker Compose behind a FastAPI REST API.',
+    tech: ['Python', 'FastAPI', 'SQLAlchemy', 'PostgreSQL', 'Docker Compose'],
+    status: 'completed',
     category: 'Personal project',
-    // repoUrl: 'https://github.com/mAtwAe/your-repo',
-    // demoUrl: 'https://your-demo.example.com',
+    repoUrl: 'https://github.com/mAtwAe/taskforge-starter',
   },
   {
-    title: 'Golang Backend API',
+    title: 'Serverless .NET API on AWS',
     description:
-      'A portfolio project exploring API design, authentication, database integration, and maintainable backend architecture using Go.',
-    tech: ['Golang', 'PostgreSQL', 'Docker', 'REST API'],
-    status: 'planned',
+      'An ASP.NET Core API running on AWS Lambda behind API Gateway, deployed with AWS SAM. GitHub Actions builds, tests and lints every change, deploys to dev on merge, and promotes to prod after manual approval, authenticating to AWS via OIDC with no stored keys.',
+    tech: ['C#', '.NET', 'AWS Lambda', 'API Gateway', 'AWS SAM', 'GitHub Actions'],
+    status: 'completed',
     category: 'Personal project',
+    repoUrl: 'https://github.com/mAtwAe/my_api',
   },
 ]
 
