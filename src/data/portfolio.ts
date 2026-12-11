@@ -196,6 +196,24 @@ export const projects: Project[] = [
     category: 'Personal project',
     repoUrl: 'https://github.com/mAtwAe/my_api',
   },
+  {
+    title: 'Personal Finance & Expense Tracker',
+    description:
+      'A personal finance application concept for recording expenses, categorizing transactions, and analyzing spending patterns.',
+    tech: ['Golang', 'PostgreSQL', 'REST API', 'React'],
+    status: 'in-development',
+    category: 'Personal project',
+    // repoUrl: 'https://github.com/mAtwAe/your-repo',
+    // demoUrl: 'https://your-demo.example.com',
+  },
+  {
+    title: 'Golang Backend API',
+    description:
+      'A portfolio project exploring API design, authentication, database integration, and maintainable backend architecture using Go.',
+    tech: ['Golang', 'PostgreSQL', 'Docker', 'REST API'],
+    status: 'planned',
+    category: 'Personal project',
+  },
 ]
 
 // ─── Experience ──────────────────────────────────────────────
